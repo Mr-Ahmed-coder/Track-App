@@ -1,8 +1,9 @@
 import axios from 'axios';
 
-const api = axios.create({
-  baseURL: '/api',
-});
+// const api = axios.create({
+//   baseURL: '/api',
+// });
+const BASE_URL = 'http://localhost:5000'  // ← still pointing to local!
 
 // Attach JWT token to every request
 api.interceptors.request.use((config) => {
