@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://your-web-service-name.onrender.com/api' // ← replace with your real backend URL
+  baseURL: 'https://track-app-money.onrender.com' // ← replace with your real backend URL
 });
 
 // Attach JWT token to every request
